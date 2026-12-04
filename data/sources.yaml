@@ -1,0 +1,90 @@
+# Documents the assistant may answer from.
+#
+# publishable: may the text (and chunks of it) go into the public repo and the HF Hub dataset?
+#   Set it to true only after you have checked the licence yourself, on the official page.
+# status: todo (not downloaded) | downloaded | parsed
+#
+# Polish official acts (ustawy, rozporządzenia, uchwały sejmiku/rady miasta) are not protected
+# by copyright: art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych.
+
+sources:
+  - id: krakow-zakaz-paliw-stalych-2016
+    title: >-
+      Uchwała nr XVIII/243/16 Sejmiku Województwa Małopolskiego z 15.01.2016 w sprawie
+      wprowadzenia na obszarze Gminy Miejskiej Kraków ograniczeń w zakresie eksploatacji
+      instalacji, w których następuje spalanie paliw
+    publisher: Sejmik Województwa Małopolskiego
+    published_in: Dz. Urz. Woj. Małopolskiego 2016 poz. 812
+    url: null  # TODO: link to the official text in the Dziennik Urzędowy, not a mirror
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false  # flip after checking the official page
+    status: todo
+
+  - id: malopolska-uchwala-antysmogowa-2017
+    title: >-
+      Uchwała nr XXXII/452/17 Sejmiku Województwa Małopolskiego z 23.01.2017 w sprawie
+      wprowadzenia na obszarze województwa małopolskiego ograniczeń w zakresie eksploatacji
+      instalacji, w których następuje spalanie paliw
+    publisher: Sejmik Województwa Małopolskiego
+    published_in: null  # TODO
+    url: null  # TODO
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false
+    status: todo
+    notes: >-
+      Amended by uchwała nr LIX/842/22 of 26.09.2022; a further amendment was consulted later.
+      Use the consolidated (current) text and record its date - the assistant must not quote
+      deadlines that no longer apply.
+
+  - id: rozporzadzenie-poziomy-substancji
+    title: >-
+      Rozporządzenie Ministra Środowiska w sprawie poziomów niektórych substancji w powietrzu
+      (tekst jednolity)
+    publisher: Minister Środowiska
+    published_in: Dz.U. 2021 poz. 845
+    url: https://eli.gov.pl/eli/DU/2021/845/ogl/pol/pdf
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false
+    status: todo
+    notes: PM10 information level 100 µg/m3 and alarm level 150 µg/m3 since the 2019 amendment.
+
+  - id: who-air-quality-guidelines-2021
+    title: >-
+      WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen
+      dioxide, sulfur dioxide and carbon monoxide
+    publisher: World Health Organization
+    published_in: 2021, ISBN 9789240034228
+    url: https://iris.who.int/handle/10665/345329
+    language: en
+    licence: CC-BY-NC-SA-3.0-IGO
+    publishable: false
+    status: todo
+    notes: >-
+      Non-commercial, attribution, share-alike: a dataset with these chunks must carry the same
+      licence. English text - a good test for the multilingual embeddings.
+
+  - id: malopolska-program-ochrony-powietrza
+    title: Program ochrony powietrza dla województwa małopolskiego (current version)
+    publisher: Sejmik Województwa Małopolskiego
+    published_in: null  # TODO: find the uchwała number and date of the version in force
+    url: null
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false
+    status: todo
+
+  - id: czyste-powietrze-zasady
+    title: Program priorytetowy „Czyste Powietrze” - zasady programu
+    publisher: NFOŚiGW
+    published_in: null
+    url: null
+    language: pl
+    licence: unknown
+    publishable: false
+    status: todo
+    notes: >-
+      A state fund's programme document, not an act of law - the copyright exemption may not
+      apply. Use for local experiments only until the licence is clear.

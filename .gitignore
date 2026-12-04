@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+# Downloaded documents stay local until their licence is checked (see data/sources.yaml).
+data/raw/
+data/parsed/
