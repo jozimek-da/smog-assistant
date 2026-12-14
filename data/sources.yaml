@@ -3,9 +3,13 @@
 # publishable: may the text (and chunks of it) go into the public repo and the HF Hub dataset?
 #   Set it to true only after you have checked the licence yourself, on the official page.
 # status: todo (not downloaded) | downloaded | parsed
+# url: the official file itself (a PDF), not a mirror. Landing pages are in notes.
 #
 # Polish official acts (ustawy, rozporządzenia, uchwały sejmiku/rady miasta) are not protected
 # by copyright: art. 4 pkt 2 ustawy o prawie autorskim i prawach pokrewnych.
+#
+# Acts of the voivodeship have no official consolidated text: an amended act is listed together
+# with its amending acts, and the parser has to keep track of which version a rule comes from.
 
 sources:
   - id: krakow-zakaz-paliw-stalych-2016
@@ -15,28 +19,46 @@ sources:
       instalacji, w których następuje spalanie paliw
     publisher: Sejmik Województwa Małopolskiego
     published_in: Dz. Urz. Woj. Małopolskiego 2016 poz. 812
-    url: null  # TODO: link to the official text in the Dziennik Urzędowy, not a mirror
+    url: https://edziennik.malopolska.uw.gov.pl/GetActPdf.ashx?year=2016&book=0&position=812
     language: pl
     licence: official-act-no-copyright
     publishable: false  # flip after checking the official page
     status: todo
+    notes: >-
+      Landing page: https://edziennik.malopolska.uw.gov.pl/legalact/2016/812/ . In force since
+      1.09.2019. No amending act found in the Dziennik Urzędowy (search 14.12.2026).
 
   - id: malopolska-uchwala-antysmogowa-2017
     title: >-
       Uchwała nr XXXII/452/17 Sejmiku Województwa Małopolskiego z 23.01.2017 w sprawie
-      wprowadzenia na obszarze województwa małopolskiego ograniczeń w zakresie eksploatacji
-      instalacji, w których następuje spalanie paliw
+      wprowadzenia na obszarze województwa małopolskiego ograniczeń i zakazów w zakresie
+      eksploatacji instalacji, w których następuje spalanie paliw
     publisher: Sejmik Województwa Małopolskiego
-    published_in: null  # TODO
-    url: null  # TODO
+    published_in: Dz. Urz. Woj. Małopolskiego 2017 poz. 787
+    url: https://edziennik.malopolska.uw.gov.pl/GetActPdf.ashx?year=2017&book=0&position=787
     language: pl
     licence: official-act-no-copyright
     publishable: false
     status: todo
     notes: >-
-      Amended by uchwała nr LIX/842/22 of 26.09.2022; a further amendment was consulted later.
-      Use the consolidated (current) text and record its date - the assistant must not quote
-      deadlines that no longer apply.
+      Landing page: https://edziennik.malopolska.uw.gov.pl/legalact/2017/787/ . Amended by
+      malopolska-uchwala-antysmogowa-zmiana-2022. A complaint against the act was heard by
+      WSA Kraków on 22.01.2026 - check the outcome before relying on it.
+
+  - id: malopolska-uchwala-antysmogowa-zmiana-2022
+    title: >-
+      Uchwała nr LIX/842/22 Sejmiku Województwa Małopolskiego z 26.09.2022 w sprawie zmiany
+      uchwały nr XXXII/452/17
+    publisher: Sejmik Województwa Małopolskiego
+    published_in: Dz. Urz. Woj. Małopolskiego 2022 poz. 6497
+    url: https://edziennik.malopolska.uw.gov.pl/GetActPdf.ashx?year=2022&book=0&position=6497
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false
+    status: todo
+    notes: >-
+      The only amending act found in the Dziennik Urzędowy (search 14.12.2026). Landing page:
+      https://edziennik.malopolska.uw.gov.pl/legalact/2022/6497/
 
   - id: rozporzadzenie-poziomy-substancji
     title: >-
@@ -49,7 +71,9 @@ sources:
     licence: official-act-no-copyright
     publishable: false
     status: todo
-    notes: PM10 information level 100 µg/m3 and alarm level 150 µg/m3 since the 2019 amendment.
+    notes: >-
+      PM10 information level 100 µg/m3 and alarm level 150 µg/m3 since the 2019 amendment.
+      Check on isap.sejm.gov.pl that no newer consolidated text exists.
 
   - id: who-air-quality-guidelines-2021
     title: >-
@@ -57,34 +81,56 @@ sources:
       dioxide, sulfur dioxide and carbon monoxide
     publisher: World Health Organization
     published_in: 2021, ISBN 9789240034228
-    url: https://iris.who.int/handle/10665/345329
+    url: https://iris.who.int/bitstreams/551b515e-2a32-4e1a-a58c-cdaecd395b19/download
     language: en
     licence: CC-BY-NC-SA-3.0-IGO
     publishable: false
     status: todo
     notes: >-
-      Non-commercial, attribution, share-alike: a dataset with these chunks must carry the same
-      licence. English text - a good test for the multilingual embeddings.
+      Landing page: https://iris.who.int/handle/10665/345329 (licence stated there). 7 MB,
+      273 pages. Non-commercial, attribution, share-alike: a dataset with these chunks must carry
+      the same licence. English text - a good test for the multilingual embeddings.
 
-  - id: malopolska-program-ochrony-powietrza
-    title: Program ochrony powietrza dla województwa małopolskiego (current version)
+  - id: malopolska-program-ochrony-powietrza-2020
+    title: >-
+      Uchwała nr XXV/373/20 Sejmiku Województwa Małopolskiego z 28.09.2020 w sprawie Programu
+      ochrony powietrza dla województwa małopolskiego
     publisher: Sejmik Województwa Małopolskiego
-    published_in: null  # TODO: find the uchwała number and date of the version in force
-    url: null
+    published_in: Dz. Urz. Woj. Małopolskiego 2020 poz. 6337
+    url: https://edziennik.malopolska.uw.gov.pl/GetActPdf.ashx?year=2020&book=0&position=6337
     language: pl
     licence: official-act-no-copyright
     publishable: false
     status: todo
+    notes: >-
+      Long document with tables - the hardest one to parse. Amended by
+      malopolska-program-ochrony-powietrza-zmiana-2023. Landing page:
+      https://edziennik.malopolska.uw.gov.pl/legalact/2020/6337/
 
-  - id: czyste-powietrze-zasady
-    title: Program priorytetowy „Czyste Powietrze” - zasady programu
+  - id: malopolska-program-ochrony-powietrza-zmiana-2023
+    title: >-
+      Uchwała nr LXXV/1102/23 Sejmiku Województwa Małopolskiego z 20.11.2023 w sprawie zmiany
+      uchwały nr XXV/373/20 (Program ochrony powietrza)
+    publisher: Sejmik Województwa Małopolskiego
+    published_in: Dz. Urz. Woj. Małopolskiego 2023 poz. 7662
+    url: https://edziennik.malopolska.uw.gov.pl/GetActPdf.ashx?year=2023&book=0&position=7662
+    language: pl
+    licence: official-act-no-copyright
+    publishable: false
+    status: todo
+    notes: Landing page https://edziennik.malopolska.uw.gov.pl/legalact/2023/7662/
+
+  - id: czyste-powietrze-program-2026
+    title: Program priorytetowy „Czyste Powietrze” (nabór od 20.07.2026)
     publisher: NFOŚiGW
-    published_in: null
-    url: null
+    published_in: "2026"
+    url: https://czystepowietrze.gov.pl/wez-dofinansowanie/dokumenty-programowe/dokumenty-obowiazujace/01_czyste_powietrze_program_priorytetowy_od_2026_07_20.pdf
     language: pl
     licence: unknown
     publishable: false
     status: todo
     notes: >-
+      Landing page with both annexes:
+      https://czystepowietrze.gov.pl/wez-dofinansowanie/dokumenty-programowe/dokumenty-obowiazujace
       A state fund's programme document, not an act of law - the copyright exemption may not
-      apply. Use for local experiments only until the licence is clear.
+      apply and the site states no licence. Use for local experiments only.
