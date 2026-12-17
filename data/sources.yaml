@@ -42,8 +42,11 @@ sources:
     status: todo
     notes: >-
       Landing page: https://edziennik.malopolska.uw.gov.pl/legalact/2017/787/ . Amended by
-      malopolska-uchwala-antysmogowa-zmiana-2022. A complaint against the act was heard by
-      WSA Kraków on 22.01.2026 - check the outcome before relying on it.
+      malopolska-uchwala-antysmogowa-zmiana-2022. A complaint against the act (B. Krzych:
+      a home fireplace is not an "installation" under art. 96 POŚ) was heard by WSA Kraków on
+      22.01.2026; the judgment announced on 5.02.2026 dismissed it, so the act stays in force.
+      The complainant announced an appeal - whether a cassation complaint reached NSA is not
+      confirmed (checked 17.12.2026; verify the case number on orzeczenia.nsa.gov.pl).
 
   - id: malopolska-uchwala-antysmogowa-zmiana-2022
     title: >-
@@ -73,7 +76,11 @@ sources:
     status: todo
     notes: >-
       PM10 information level 100 µg/m3 and alarm level 150 µg/m3 since the 2019 amendment.
-      Check on isap.sejm.gov.pl that no newer consolidated text exists.
+      ISAP lists Dz.U. 2021 poz. 845 as the consolidated text in force (checked 17.12.2026 via
+      search; isap.sejm.gov.pl blocks bots, confirm by hand). Likely to be replaced: Directive
+      (EU) 2024/2881 had to be transposed by 11.12.2026 and the Polish "ustawa o jakości
+      powietrza" was still a draft in 11.2026. From 2030 the annual limit values drop to
+      PM10 20 µg/m3 and PM2.5 10 µg/m3 - keep "current" vs "from 2030" questions in the eval set.
 
   - id: who-air-quality-guidelines-2021
     title: >-
